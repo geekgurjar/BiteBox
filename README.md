@@ -4,6 +4,25 @@
 
 ---
 
+## 🏆 Achievement – Ideathon 2025 Winner
+
+**BiteBox won First Position at Ideathon 2025**, recognizing the project’s innovation, feasibility, and real-world impact in the food-tech and campus delivery space.
+
+The solution was appreciated for:
+- Solving daily meal-access problems for students
+- Offering customizable and affordable tiffin options
+- Strong technical implementation and scalability
+- Startup-ready execution model
+
+<p align="center">
+  <img 
+    src="https://drive.google.com/uc?export=view&id=1VX5XdZY486IFZaO0-3S3mb4fZMrtn8ET"
+    alt="BiteBox - Ideathon 2025 First Position"
+    width="900"
+  />
+</p>
+---
+
 ## 🔍 About
 
 Currently serving **100+ real users** actively ordering through BiteBox.
