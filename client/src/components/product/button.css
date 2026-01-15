@@ -1,0 +1,74 @@
+div[class*=box] {
+	height: 33.33%;
+	 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+ 
+}
+
+
+.box-2 { 
+    background-color: #3C3C3C; 
+    margin: 3px;
+}
+
+
+.btn11 {
+    margin: 10px;
+	line-height: 50px;
+	height: 50px;
+	text-align: center;
+	width: 250px;
+	cursor: pointer;
+    color: aqua;
+}
+
+.item11:hover{
+	transform: scale(1.051);
+	-webkit-transform: scale(1.051);
+	-moz-transform: scale(1.051);
+	-ms-transform: scale(1.051);
+	-o-transform: scale(1.051);
+	transition: 1s ease;
+	-webkit-transition: 1s ease;
+	-moz-transition: 1s ease;
+	-ms-transition: 1s ease;
+	-o-transition: 1s ease;
+}
+
+
+.item1:hover {
+	transform: matrix(0,1,1,0,0,0);
+	-webkit-transform: matrix(0,1,1,0,0,0);
+	-moz-transform: matrix(0,1,1,0,0,0);
+	-ms-transform: matrix(0,1,1,0,0,0);
+	-o-transform: matrix(0,1,1,0,0,0);
+	transition: 1s ease-in;
+	-webkit-transition: 1s ease-in;
+	-moz-transition: 1s ease-in;
+	-ms-transition: 1s ease-in;
+	-o-transition: 1s ease-in;
+} 
+
+
+
+
+.card {
+	display: flex;
+	flex-direction: column;
+	height: 100%; /* Allow the card to fill the parent container height */
+  }
+  
+  .card-body {
+	flex-grow: 1; /* This will allow the body to take available space */
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between; /* Space out items in the body */
+  }
+  
+  .card-img-top {
+	object-fit: cover; /* Ensure the image fills its container */
+	height: 150px; /* Fixed height for images */
+  }

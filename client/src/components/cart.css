@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200&display=swap');
+
+/* body {
+  font-family: 'Manrope', sans-serif;
+  background:#eee;
+} */
+
+.size span {
+  font-size: 11px;
+}
+
+.color span {
+  font-size: 11px;
+}
+
+.product-deta {
+  margin-right: 70px;
+}
+
+.gift-card:focus {
+  box-shadow: none;
+}
+
+.pay-button {
+  color: #fff;
+}
+
+.pay-button:hover {
+  color: #fff;
+}
+
+.pay-button:focus {
+  color: #fff;
+  box-shadow: none;
+}
+
+.text-grey {
+  color: #a39f9f;
+}
+
+.qty i {
+  font-size: 11px;
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+/* table */
+.horizontal-table {
+  display: flex;
+  flex-direction: column; /* Align rows vertically */
+  width: 100%; /* Set width as needed */
+  border: 1px solid #ccc; /* Optional: for visual separation */
+  border-radius: 5px; /* Optional: rounded corners */
+  overflow: hidden; /* Optional: to contain rounded corners */
+}
+
+.table-row {
+  display: flex; /* Align cells in a row */
+  justify-content: space-between; /* Space between cells */
+  padding: 10px; /* Add some padding */
+  border-bottom: 1px solid #eee; /* Optional: for row separation */
+}
+
+.table-cell {
+  flex: 1; /* Make cells take equal space */
+  text-align: left; /* Align text to the left */
+}
+
+.table-cell:last-child {
+  text-align: right; /* Align the last cell text to the right */
+}
+
+.table-row:last-child {
+  border-bottom: none; /* Remove border from the last row */
+}
+
+/* Responsive styles */
+@media (max-width: 400px) {
+  .totalprice table {
+      font-size: 12px; /* Adjust the font size as needed */
+  }
+
+  .totalprice th,
+  .totalprice td {
+      padding: 5px; /* Adjust padding for a better fit */
+  }
+}
+

@@ -1,0 +1,43 @@
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+  
+  .price {
+    font-size: 1.5em; /* Bigger font size for the price */
+    color: #28a745; /* Green color for the price */
+    font-weight: bold;
+    margin: 10px 0; /* Margin for spacing */
+  }
+  
+  .btn-add-to-cart {
+    padding: 10px 15px;
+    background-color: #ffcc00; /* Yellow background */
+    color: #000; /* Black text */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right: 10px; /* Gap between buttons */
+  }
+  
+  .btn-add-to-cart:hover {
+    background-color: #ffbb00; /* Darker yellow on hover */
+  }
+  
+  .btn-more-details {
+    padding: 10px 15px;
+    background-color: #007bff; /* Blue background */
+    color: #fff; /* White text */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-more-details:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+  }
+  

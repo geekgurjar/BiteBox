@@ -1,0 +1,57 @@
+/* General container for cards */
+.card-container121 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); /* Responsive grid layout */
+  gap: 1rem;
+  padding: 20px;
+  justify-items: center; /* Centers items in each grid cell */
+}
+
+/* Image styling - Uniform circular images */
+.photo img {
+  width: 100px; /* Initial width for images */
+  height: 100px; /* Initial height for images */
+  border-radius: 50%; /* Makes the image circular */
+  object-fit: cover; /* Ensures the image fills the circle properly */
+  display: block;
+}
+
+/* Restaurant name styling */
+.restaurant-name {
+  font-size: 1rem;
+  margin-top: 10px;
+  font-weight: bold;
+  color: black; /* Sets text color to black */
+  text-decoration: none; /* Ensures no underline */
+  text-align: center; /* Center-aligns the text */
+}
+
+/* Remove underline from any anchor tags (links) inside the card */
+.card-container121 a {
+  text-decoration: none; /* Removes underline from links */
+  color: inherit; /* Inherits color from parent (black in this case) */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .photo img {
+    width: 80px; /* Smaller image size for smaller screens */
+    height: 80px;
+  }
+
+  .restaurant-name {
+    font-size: 0.9rem; /* Slightly smaller font on tablets and smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .photo img {
+    width: 60px; /* Smaller image size for very small screens */
+    height: 60px;
+  }
+
+  .restaurant-name {
+    font-size: 0.7rem; /* Further decrease text size for very small screens */
+    text-decoration: none; /* Ensures no underline */
+  }
+}

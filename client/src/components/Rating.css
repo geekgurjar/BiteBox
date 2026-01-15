@@ -1,0 +1,110 @@
+.star-rating {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  background: linear-gradient(to right, #f0f4f8, #e0e7ff);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.stars {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.star {
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.star:hover {
+  transform: scale(1.1);
+}
+
+.star-icon {
+  font-size: 30px;
+}
+
+.rating-percentage {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #666;
+}
+
+.thank-you-message {
+  text-align: center;
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.rating-summary {
+  margin-top: 20px;
+}
+
+.summary-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.progress-bar {
+  flex-grow: 1;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  margin: 0 10px;
+  position: relative;
+}
+
+.progress {
+  height: 100%;
+  background: #4caf50;
+  border-radius: 5px;
+}
+
+.feedback-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.feedback-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  resize: none;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.send-feedback-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.send-feedback-button:hover {
+  background-color: #0056b3;
+}
+
+.email-sent-message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #4caf50;
+  text-align: center;
+}

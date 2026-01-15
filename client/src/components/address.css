@@ -1,0 +1,116 @@
+/* address.css */
+
+.address-container {
+    background: linear-gradient(to right, #3931af, #00c6ff);
+    margin: 8vh auto;
+    border-radius: 12px;
+    padding: 10px;
+    max-width: 600px;
+  }
+  
+  .address-left {
+    margin-top: 30px;
+    text-align: center;
+  }
+  
+  .address-left h3 {
+    color: white;
+  }
+  
+  .address-left p {
+    color: #f2f2f2;
+    font-size: 14px;
+    font-weight: 300;
+  }
+  
+  .back-button {
+    background-color: #fff;
+    color: #000;
+    font-weight: 600;
+    margin-top: 40px;
+  }
+  
+  .card-custom {
+    border-radius: 20px;
+    background-color: #f8f9fa;
+    height: auto;
+    padding: 20px;
+  }
+  
+  .form-wrapper {
+    padding: 20px;
+  }
+  
+  .input-custom {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+  }
+  
+  .input-custom:focus {
+    border-color: #0062cc;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 98, 204, 0.3);
+  }
+  
+  .submit-btn {
+    background-color: #0062cc;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 14px;
+    font-size: 16px;
+    width: 100%;
+  }
+  
+  @media (max-width: 768px) {
+    .address-container {
+      margin: 4vh 1vh;
+      padding: 10px;
+    }
+  
+    .input-custom {
+      font-size: 15px;
+      padding: 12px 16px;
+      width: 100%;
+    }
+  
+    .row.mb-4 {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+  
+    .submit-btn {
+      font-size: 15px;
+      padding: 12px;
+      width: 100%;
+      margin-top: 12px;
+    }
+  }
+  
+  @media (max-width: 400px) {
+    .address-container {
+      margin: 2vh 1vh;
+      padding: 8px;
+    }
+  
+    .input-custom {
+      font-size: 14px;
+      padding: 12px 14px;
+      width: 100%;
+    }
+  
+    .form-wrapper {
+      padding: 10px;
+    }
+  
+    .submit-btn {
+      font-size: 14px;
+      padding: 10px;
+      width: 100%;
+    }
+  }
